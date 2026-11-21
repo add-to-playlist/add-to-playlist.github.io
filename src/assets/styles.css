@@ -105,6 +105,13 @@ blockquote p:last-child {
     border-left: 0.25rem solid var(--pico-muted-border-color);
     padding-left: 0.75rem;
 }
+.track-note {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    background-color: var(--pico-background-color);
+    border-radius: var(--pico-border-radius);
+}
 .track-list > .track:not(:last-child) {
     margin-bottom: 0;
 }
@@ -148,7 +155,8 @@ blockquote p:last-child {
     text-transform: uppercase;
     white-space: nowrap;
 }
-.track-connection-label {
+.track-connection-label,
+.note-label {
     display: flex;
     margin-right: 0;
     margin-bottom: 0.25rem;

@@ -120,22 +120,22 @@
                         {% endif %}
                     </p>
 
-                    {% if track.has_comments %}
-                        <p class="note">
-                            <span class="note-label">
-                                {{ icons.note() }}
-                                Note
-                            </span>
-                            {{ track.comments }}
-                        </p>
-                    {% endif %}
-
                     <footer>
                         <small>
                             Chosen by {{ track.chosen_by }}
                         </small>
                     </footer>
                 </div>
+
+                {% if track.has_comments %}
+                    <p class="note track-note">
+                        <span class="note-label">
+                            {{ icons.note() }}
+                            Note
+                        </span>
+                        {{ track.comments }}
+                    </p>
+                {% endif %}
             </article>
         {% endfor %}
     </div>

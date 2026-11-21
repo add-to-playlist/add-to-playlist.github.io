@@ -7920,7 +7920,7 @@
         "chosen_by": "Neil Brand",
         "connection": "Use of major seventh chords and celebratory, joyful transitions.",
         "timestamp": "27:16",
-        "comments": "Stravinsky's \"Firebird\" was also selected as track #1 in series 2, episode 5 (\"Infernal Dance\" movement)."
+        "comments": "Stravinsky's \"Firebird\" was also selected as track #1 in series 2, episode 5 (\"Infernal Dance\" movement), and again as track #4 in series 19, episode 3."
       },
       {
         "artist": "ABBA",
@@ -17759,5 +17759,130 @@
     "description": "Bassoonist Amy Harman and clarinettist and composer Lloyd Coleman add five more tracks.",
     "image": "p0m2t813.jpg",
     "comments": "Producer Jerome Weatherald's final recording of the show, having produced all 134 episodes to date."
+  },
+  {
+    "id": "m0034c6d",
+    "url": "https://www.bbc.co.uk/programmes/m0034c6d",
+    "broadcast": "2026-11-20T19:15:00+00:00",
+    "playlist_tracks": [
+      {
+        "artist": "Suzi Quatro",
+        "name": "Can the Can",
+        "chosen_by": "Anna Phoebe",
+        "connection": "Liverpool's Cavern Club, where the \"Blind Date\" presenter Cilla Black worked as a cloakroom attendant and sometimes sang on stage.",
+        "timestamp": "02:18",
+        "spotify": {
+          "id": "1zaiZAuhPkQfhhY9X2mTnn",
+          "url": "https://open.spotify.com/track/1zaiZAuhPkQfhhY9X2mTnn",
+          "name": "Can the Can",
+          "artists": [
+            {
+              "id": "15jHZ1EZwmm2QDjKctvqJQ",
+              "name": "Suzi Quatro"
+            }
+          ],
+          "released": "1973-10-01",
+          "image": "c371a114ce7bb6ef8df27731",
+          "isrc": "GBAYE7300068",
+          "duration_ms": 214400
+        }
+      },
+      {
+        "artist": "Jacques Offenbach",
+        "name": "Galop Infernal from Orpheus in the Underworld (Can-Can)",
+        "chosen_by": "Matilda Lloyd",
+        "connection": "Wordplay: \"Can the Can\" / \"Can-Can\".",
+        "timestamp": "09:55",
+        "spotify": {
+          "id": "3s9Meu216aqkaijL0IF8ps",
+          "url": "https://open.spotify.com/track/3s9Meu216aqkaijL0IF8ps",
+          "name": "Offenbach: Orph\u00e9e aux enfers, Act 2: Menuet et galop infernal. \"Ce bal est original\" (Pluton, Jupiter, V\u00e9nus, Eurydice, Ch\u0153ur)",
+          "artists": [
+            {
+              "id": "4OihBPCQzR4GfbzqOY69Xm",
+              "name": "Jacques Offenbach"
+            }
+          ],
+          "released": "1998-01-01",
+          "image": "7491b19bf88b4b552859ca50",
+          "isrc": "GBAYC9701820",
+          "duration_ms": 115533
+        }
+      },
+      {
+        "artist": "Les Tueuses de Mapouka",
+        "name": "Ahou",
+        "chosen_by": "Jeffrey Boakye",
+        "connection": "Scandalous dances: the Can-Can's high kicks and exposed petticoats, and twerking's moral panic; the Mapouka dance is an ancestor of twerking.",
+        "timestamp": "17:23",
+        "spotify": {
+          "id": "1P48jVakT0rAGjKPCq5SVS",
+          "url": "https://open.spotify.com/track/1P48jVakT0rAGjKPCq5SVS",
+          "name": "Ahou",
+          "artists": [
+            {
+              "id": "6YcQztFWAF0A1WIhbQtNt2",
+              "name": "Les Tueuses du Mapouka"
+            }
+          ],
+          "released": "1999-11-17",
+          "image": "d10634cf361c01c92289285d",
+          "isrc": "GX8LE2683055",
+          "duration_ms": 281939
+        }
+      },
+      {
+        "artist": "Igor Stravinsky",
+        "name": "Infernal Dance from The Firebird",
+        "chosen_by": "Keelan Carew",
+        "connection": "The orchestral hit sampled about 10 seconds into \"Ahou\" originates from the opening of Stravinsky's \"Infernal Dance\", via the Fairlight CMI sample library.",
+        "timestamp": "25:05",
+        "comments": "Third time Stravinsky's \"Firebird\" has been picked, and the second time for the \"Infernal Dance\" movement (previously track #1 in series 2, episode 5; the \"Finale\" was track #4 in series 7, episode 9).",
+        "spotify": {
+          "id": "2fAw0FmM2VL47BEuxPBEqu",
+          "url": "https://open.spotify.com/track/2fAw0FmM2VL47BEuxPBEqu",
+          "name": "The Firebird, K010: IX. Danse infernale de tous les sujets de Kastchei",
+          "artists": [
+            {
+              "id": "7ie36YytMoKtPiL7tUvmoE",
+              "name": "Igor Stravinsky"
+            }
+          ],
+          "released": "2022-03-25",
+          "image": "8876898a39db2c2a0e6d021c",
+          "isrc": "GBDGQ2109609",
+          "duration_ms": 279346
+        }
+      },
+      {
+        "artist": "Britney Spears",
+        "name": "...Baby One More Time",
+        "chosen_by": "Anna Phoebe",
+        "connection": "A relatively unknown young artist catapulted to global stardom after others turned down the opportunity, as Stravinsky did with \"The Firebird\" after Nikolai Tcherepnin withdrew and three other composers passed; TLC, Backstreet Boys and Five all rejected \"...Baby One More Time\".",
+        "timestamp": "32:43",
+        "spotify": {
+          "id": "3MjUtNVVq3C8Fn0MP3zhXa",
+          "url": "https://open.spotify.com/track/3MjUtNVVq3C8Fn0MP3zhXa",
+          "name": "...Baby One More Time",
+          "artists": [
+            {
+              "id": "26dSoYclwsYLMAKD3tpOr4",
+              "name": "Britney Spears"
+            }
+          ],
+          "released": "1999-01-12",
+          "image": "36cf58e3e7cf36a145b1da18",
+          "isrc": "USJI19810404",
+          "duration_ms": 211066
+        }
+      }
+    ],
+    "series": 19,
+    "episode": 3,
+    "name": "Britney Spears and The Can-Can with a spot of twerking",
+    "duration_seconds": 2519,
+    "released": "2026-11-20T06:00:00+00:00",
+    "description": "Jeffrey Boakye and Anna Phoebe explore the rich web of connections in music.",
+    "image": "p0m2t813.jpg"
   }
 ]

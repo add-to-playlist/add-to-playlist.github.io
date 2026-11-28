@@ -17884,5 +17884,134 @@
     "released": "2026-11-20T06:00:00+00:00",
     "description": "Jeffrey Boakye and Anna Phoebe explore the rich web of connections in music.",
     "image": "p0m2t813.jpg"
+  },
+  {
+    "id": "m0034mhj",
+    "url": "https://www.bbc.co.uk/programmes/m0034mhj",
+    "broadcast": "2026-11-27T19:15:00+00:00",
+    "playlist_tracks": [
+      {
+        "artist": "Olivia Newton-John and John Travolta",
+        "name": "Summer Nights",
+        "chosen_by": "Jeffrey Boakye",
+        "connection": "Music video for \"...Baby One More Time\" filmed at Venice High School, the same school used as the exterior location for Rydell High in the 1978 film \"Grease\".",
+        "timestamp": "03:11",
+        "spotify": {
+          "id": "2AVkArcfALVk2X8sfPRzya",
+          "url": "https://open.spotify.com/track/2AVkArcfALVk2X8sfPRzya",
+          "name": "Summer Nights - From \u201cGrease\u201d",
+          "artists": [
+            {
+              "id": "4hKkEHkaqCsyxNxXEsszVH",
+              "name": "John Travolta"
+            },
+            {
+              "id": "4BoRxUdrcgbbq1rxJvvhg9",
+              "name": "Olivia Newton-John"
+            }
+          ],
+          "released": "1978-04-04",
+          "image": "b68df485f3304211904548a8",
+          "isrc": "NLF057890002",
+          "duration_ms": 216906
+        }
+      },
+      {
+        "artist": "Bobby Rydell",
+        "name": "Volare",
+        "chosen_by": "Debbie Wiseman",
+        "connection": "Rydell High School in \"Grease\" is named after Bobby Rydell.",
+        "timestamp": "11:16",
+        "spotify": {
+          "id": "1QsmfVBlNDLMcKjVvNQB7V",
+          "url": "https://open.spotify.com/track/1QsmfVBlNDLMcKjVvNQB7V",
+          "name": "Volare",
+          "artists": [
+            {
+              "id": "4hJTgr1adnhIkhmD9jLzd6",
+              "name": "Bobby Rydell"
+            }
+          ],
+          "released": "2001-09-20",
+          "image": "2330f163bdf2793326ed97d7",
+          "isrc": "ZA42A1527700",
+          "duration_ms": 156640
+        }
+      },
+      {
+        "artist": "Mahmood",
+        "name": "Soldi",
+        "chosen_by": "Anna Phoebe",
+        "connection": "Original version of \"Volare\" by Domenico Modugno won the Sanremo Music Festival in 1958; \"Soldi\" won the same festival in 2019.",
+        "timestamp": "16:13",
+        "spotify": {
+          "id": "4szQkW1CDHqbRZGltXJdd3",
+          "url": "https://open.spotify.com/track/4szQkW1CDHqbRZGltXJdd3",
+          "name": "Soldi",
+          "artists": [
+            {
+              "id": "06nvjg4wBANK6DCHjqtPNd",
+              "name": "Mahmood"
+            }
+          ],
+          "released": "2019-02-22",
+          "image": "c60b6ec17dcd820b3b6cd380",
+          "isrc": "ITUM71900060",
+          "duration_ms": 195133
+        }
+      },
+      {
+        "artist": "Tracy Chapman",
+        "name": "Fast Car",
+        "chosen_by": "Soweto Kinch",
+        "connection": "Core of each song is a simple, repeating instrumental refrain (piano in \"Soldi\", guitar in \"Fast Car\"), with a solo artist telling a personal childhood story; childhood trauma and a father who left; quiet resilience.",
+        "timestamp": "23:22",
+        "spotify": {
+          "id": "2M9ro2krNb7nr7HSprkEgo",
+          "url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
+          "name": "Fast Car",
+          "artists": [
+            {
+              "id": "7oPgCQqMMXEXrNau5vxYZP",
+              "name": "Tracy Chapman"
+            }
+          ],
+          "released": "1988-04-05",
+          "image": "90b8a540137ee2a718a369f9",
+          "isrc": "USEE10180719",
+          "duration_ms": 296800
+        }
+      },
+      {
+        "artist": "Susan Boyle",
+        "name": "I Dreamed a Dream",
+        "chosen_by": "Jeffrey Boakye",
+        "connection": "Career launched by a single live, life-changing televised performance that made the artist a superstar overnight.",
+        "timestamp": "30:34",
+        "comments": "A song from \"Les Mis\u00e9rables\" was also selected as track #4 in series 3, episode 1 (\"One Day More\").",
+        "spotify": {
+          "id": "6umBxaxgV2q52o3Q8wH2Ma",
+          "url": "https://open.spotify.com/track/6umBxaxgV2q52o3Q8wH2Ma",
+          "name": "I Dreamed a Dream",
+          "artists": [
+            {
+              "id": "1qAuetfG6mhtDgsVIffWQc",
+              "name": "Susan Boyle"
+            }
+          ],
+          "released": "2009-11-20",
+          "image": "295137048324d6bdc164bcbc",
+          "isrc": "GBHMU0900087",
+          "duration_ms": 190560
+        }
+      }
+    ],
+    "series": 19,
+    "episode": 4,
+    "name": "Tracy Chapman and Olivia Newton-John dream a dream",
+    "duration_seconds": 2520,
+    "released": "2026-11-27T06:00:00+00:00",
+    "description": "Debbie Wiseman and Soweto Kinch join Jeffrey and Anna.",
+    "image": "p0m2t813.jpg"
   }
 ]

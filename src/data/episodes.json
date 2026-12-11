@@ -18021,5 +18021,129 @@
     "released": "2026-11-27T06:00:00+00:00",
     "description": "Debbie Wiseman and Soweto Kinch join Jeffrey and Anna.",
     "image": "p0m2t813.jpg"
+  },
+  {
+    "id": "m0034y96",
+    "url": "https://www.bbc.co.uk/programmes/m0034y96",
+    "broadcast": "2026-12-04T19:15:00+00:00",
+    "playlist_tracks": [
+      {
+        "artist": "Gary Numan",
+        "name": "Cars",
+        "spotify": {
+          "id": "4QQEzkxcONBthDLfzqIh9S",
+          "url": "https://open.spotify.com/track/4QQEzkxcONBthDLfzqIh9S",
+          "name": "Cars",
+          "artists": [
+            {
+              "id": "5KQMtyPE8DCQNUzoNqlEsE",
+              "name": "Gary Numan"
+            }
+          ],
+          "released": "1979-09-07",
+          "image": "0b3bc5a3aa41c71b256e0e22",
+          "isrc": "GBAZP9700067",
+          "duration_ms": 238906
+        },
+        "chosen_by": "Anna Phoebe",
+        "connection": "Both artists have spoken openly about having Asperger's syndrome and how it helps their work; Gary Numan described it as a \"gift\" that gives focus and obsession.",
+        "timestamp": "03:36"
+      },
+      {
+        "artist": "Ravel",
+        "name": "Pavane pour une infante d\u00e9funte",
+        "spotify": {
+          "id": "2iqmuKf6s6i3zAoC4TDib9",
+          "url": "https://open.spotify.com/track/2iqmuKf6s6i3zAoC4TDib9",
+          "name": "Pavane pour une infante d\u00e9funte, M. 19 (Version for Orchestra)",
+          "artists": [
+            {
+              "id": "17hR0sYHpx7VYTMRfFUOmY",
+              "name": "Maurice Ravel"
+            }
+          ],
+          "released": "2015-04-07",
+          "image": "4922eba870edc2394273eba6",
+          "isrc": "SEAES1450140",
+          "duration_ms": 390040
+        },
+        "chosen_by": "Nicholas McCarthy",
+        "connection": "Gary Numan became an aerobatic pilot; Ravel had a love of airplanes and tried to join the French Air Service during the First World War.",
+        "timestamp": "10:04"
+      },
+      {
+        "artist": "Amy Winehouse",
+        "name": "Rehab",
+        "spotify": {
+          "id": "1L5tZi0izXsi5Kk5OJf4W0",
+          "url": "https://open.spotify.com/track/1L5tZi0izXsi5Kk5OJf4W0",
+          "name": "Rehab",
+          "artists": [
+            {
+              "id": "6Q192DXotxtaysaqNPy5yR",
+              "name": "Amy Winehouse"
+            }
+          ],
+          "released": "2006-10-27",
+          "image": "dc65d5638a3de4a0bdf3c05f",
+          "isrc": "GBUM70603730",
+          "duration_ms": 213760
+        },
+        "chosen_by": "Jeffrey Boakye",
+        "connection": "Ravel called the Pavane an \"evocation\" of the old court dance, capturing its mood rather than copying it; \"Rehab\" and Back to Black similarly evoke the sound of 1960s soul (Motown, Stax, girl groups) rather than merely sampling it.",
+        "timestamp": "18:16"
+      },
+      {
+        "artist": "Donny Hathaway",
+        "name": "I love you more than you\u2019ll ever know",
+        "spotify": {
+          "id": "0t92iahNjUv8B9J7U7IU0L",
+          "url": "https://open.spotify.com/track/0t92iahNjUv8B9J7U7IU0L",
+          "name": "I Love You More Than You'll Ever Know",
+          "artists": [
+            {
+              "id": "0HU0U9kdXEHZVxUNbuQe8S",
+              "name": "Donny Hathaway"
+            }
+          ],
+          "released": "1973",
+          "image": "0291d92423947dac9186bc8a",
+          "isrc": "USEE10180228",
+          "duration_ms": 320280
+        },
+        "chosen_by": "RuthAnne",
+        "connection": "Amy Winehouse names Donny Hathaway in the lyric \"there's nothing that you can teach me that I can't learn from Mr Hathaway\"; Winehouse also covered this song live.",
+        "timestamp": "26:37"
+      },
+      {
+        "artist": "Alfred Newman",
+        "name": "20th Century Fox Fanfare",
+        "spotify": {
+          "id": "14uThmWkOAgzyLVoRkYT3N",
+          "url": "https://open.spotify.com/track/14uThmWkOAgzyLVoRkYT3N",
+          "name": "20th century Fox Fanfare",
+          "artists": [
+            {
+              "id": "2e7myQwGa7Vyp7sss8brVC",
+              "name": "Alfred Newman"
+            }
+          ],
+          "released": "2015-09-01",
+          "image": "fad6746fa96ee359881b4e3a",
+          "isrc": "GBHZU1508601",
+          "duration_ms": 23586
+        },
+        "chosen_by": "Anna Phoebe",
+        "connection": "The snare drum is the backbone of the Donny Hathaway track; the snare sets the tone and drives forward with urgency and expectation in the fanfare.",
+        "timestamp": "33:40"
+      }
+    ],
+    "series": 19,
+    "episode": 5,
+    "name": "Amy Winehouse, Ravel and the world\u2019s most famous fanfare",
+    "duration_seconds": 2521,
+    "released": "2026-12-04T10:11:00+00:00",
+    "description": "Songwriter RuthAnne and pianist Nicholas McCarthy join Jeffrey Boakye and Anna Phoebe.",
+    "image": "p0m2t813.jpg"
   }
 ]

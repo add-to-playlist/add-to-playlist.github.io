@@ -18145,5 +18145,130 @@
     "released": "2026-12-04T10:11:00+00:00",
     "description": "Songwriter RuthAnne and pianist Nicholas McCarthy join Jeffrey Boakye and Anna Phoebe.",
     "image": "p0m2t813.jpg"
+  },
+  {
+    "id": "m00357gt",
+    "url": "https://www.bbc.co.uk/programmes/m00357gt",
+    "broadcast": "2026-12-11T19:15:00+00:00",
+    "playlist_tracks": [
+      {
+        "artist": "Peggy Seeger",
+        "name": "I'm Gonna Be an Engineer",
+        "spotify": {
+          "id": "1bXhsrCeznTkbigKIqVIQq",
+          "url": "https://open.spotify.com/track/1bXhsrCeznTkbigKIqVIQq",
+          "name": "I'm Gonna Be an Engineer",
+          "artists": [
+            {
+              "id": "0gXQn7UrpopDb2TIkmIjoU",
+              "name": "Peggy Seeger"
+            }
+          ],
+          "released": "1992-05-21",
+          "image": "93751c294991b5fef4fe1de6",
+          "isrc": "USSF19204816",
+          "duration_ms": 271466
+        },
+        "chosen_by": "Jeffrey Boakye",
+        "connection": "Musical dynasties: the Newman family's multi-generational film composing legacy parallels the Seeger family's folk music lineage.",
+        "timestamp": "03:28",
+        "comments": "Second time a \"musical dynasty\" connection has been made (previously used in series 11, episode 7)."
+      },
+      {
+        "artist": "Sergei Rachmaninov",
+        "name": "Prelude in C sharp minor",
+        "spotify": {
+          "id": "2OCTGisuCvPdGb4VqbFqZk",
+          "url": "https://open.spotify.com/track/2OCTGisuCvPdGb4VqbFqZk",
+          "name": "5 Morceaux de fantaisie, Op. 3: No. 2, Prelude in C-Sharp Minor",
+          "artists": [
+            {
+              "id": "0Kekt6CKSo0m5mivKcoH51",
+              "name": "Sergei Rachmaninoff"
+            }
+          ],
+          "released": "1964-01-01",
+          "image": "fcf040cac390a936f0e396e7",
+          "isrc": "GBF077540101",
+          "duration_ms": 273986
+        },
+        "chosen_by": "Lucy Parham",
+        "connection": "Self-imposed political exile: Peggy Seeger's passport revoked after travelling to China and the Soviet Union; Rachmaninoff fled Russia in 1917 and never returned. Ashkenazy, the performer, also left Russia.",
+        "timestamp": "11:12"
+      },
+      {
+        "artist": "Nina Simone",
+        "name": "My Baby Just Cares for Me",
+        "spotify": {
+          "id": "5Lhjlnly9Ynhf52ojQS534",
+          "url": "https://open.spotify.com/track/5Lhjlnly9Ynhf52ojQS534",
+          "name": "My Baby Just Cares for Me (2013 - Remaster)",
+          "artists": [
+            {
+              "id": "7G1GBhoKtEPnP86X2PvEYO",
+              "name": "Nina Simone"
+            }
+          ],
+          "released": "1959-02",
+          "image": "79d4b738f89a33471c9e0aa6",
+          "isrc": "QMSGD1370006",
+          "duration_ms": 215746
+        },
+        "chosen_by": "Anna Phoebe",
+        "connection": "Flat fee with no royalties: Rachmaninoff received a one-off payment of 40 rubles for the Prelude; Nina Simone was paid $3,000 for the whole album and earned nothing when the track became a UK top 10 hit via a perfume advert.",
+        "timestamp": "19:55"
+      },
+      {
+        "artist": "The Carpenters",
+        "name": "We've Only Just Begun",
+        "spotify": {
+          "id": "7nXZCcFAy1oCKQG2SqLszv",
+          "url": "https://open.spotify.com/track/7nXZCcFAy1oCKQG2SqLszv",
+          "name": "We've Only Just Begun",
+          "artists": [
+            {
+              "id": "1eEfMU2AhEo7XnKgL7c304",
+              "name": "Carpenters"
+            }
+          ],
+          "released": "1970-01-01",
+          "image": "f33f1738a2764489750e3535",
+          "isrc": "USAM17000368",
+          "duration_ms": 184426
+        },
+        "chosen_by": "Neil Brand",
+        "connection": "Songs that began as advertisements: \"My Baby Just Cares for Me\" found new success via a perfume commercial; \"We've Only Just Begun\" was written for a California bank advert in 1969.",
+        "timestamp": "28:21"
+      },
+      {
+        "artist": "Aralola Olamuyiwa",
+        "name": "Omo Yoruba",
+        "spotify": {
+          "id": "5VaXWs8FNeHI45A6Gc5f6v",
+          "url": "https://open.spotify.com/track/5VaXWs8FNeHI45A6Gc5f6v",
+          "name": "Omo Yoruba",
+          "artists": [
+            {
+              "id": "7v6hAVHkL6t1qOnuZYFvs5",
+              "name": "Ara"
+            }
+          ],
+          "released": "2019-10-13",
+          "image": "cece0951ce68710cb1cb1ff1",
+          "isrc": "USJ3V1872845",
+          "duration_ms": 251715
+        },
+        "chosen_by": "Jeffrey Boakye",
+        "connection": "Women who drum and sing: Karen Carpenter fronted the Carpenters on vocals and drums; Aralola is known as the \"Queen of the Talking Drums\", an instrument traditionally played only by men.",
+        "timestamp": "35:56"
+      }
+    ],
+    "series": 19,
+    "episode": 6,
+    "name": "Nina Simone and Peggy Seeger want to be given their due",
+    "duration_seconds": 2567,
+    "released": "2026-12-11T06:00:00+00:00",
+    "description": "Lucy Parham and Neil Brand join Anna and Jeffrey to add five more tracks",
+    "image": "p0m2t813.jpg"
   }
 ]
